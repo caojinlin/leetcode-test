@@ -10,7 +10,7 @@ public class ChooseSort1 {
     //时间复杂度：O(N^2)
     //算法特点：排序时间和初始顺序无关，即使初始已经排好序了，也要耗费O(N^2)的时间
     public static void sortIntegers(int[] arr) {
-
+        System.out.println("test a");
         //边界值判断
         if (arr == null || arr.length <= 0) {
             return;
